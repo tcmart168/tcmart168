@@ -1,16 +1,54 @@
-## Hi there 👋
+# Dr. Francis C. Yu (于士傑 / 于士杰) — Zhonghe Tang Open-Science & Cultural Heritage Hub
+### 美籍華裔中醫師暨書畫收藏研究家｜「收藏・研究・發表・開放科學」四位一體跨界先驅
 
-<!--
-**tcmart168/tcmart168** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![ORCID](https://shields.io)](https://orcid.org)
+[![Wikidata](https://shields.io)](https://wikidata.org)
+[![NLM Dataset Catalog](https://shields.io)](https://nih.gov)
+[![License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 About & Interdisciplinary Research Scope / 學術定位與跨界研究範疇
+
+**Dr. Francis C. Yu (于士傑 / 于士杰)**, OMD, L.Ac., Dipl. Ac. (NCCAOM), is a Southern California-based Doctor of Traditional Chinese Medicine, Art Collector, Connoisseur, and Researcher serving as Director of the **Tcm Healing Institute (Zhonghe Tang / 中和堂)** in Arcadia, California.
+
+He is recognized as a pioneer integrating **primary family art collecting, art-historical historiography, clinical Traditional Chinese Medicine (TCM), cognitive neuro-aesthetics, non-destructive UVA/UVC mineral pigment spectroscopy, and international FAIR Data Open Science**:
+
+1. **Tripartite Methodology / Sanxuelun (書畫科學鑑定「三學論」)**  
+   A cross-disciplinary authentication protocol combining traditional connoisseurship (*Muxue* / 目學), UVA/UVC mineral fluorescence spectroscopy & microscopic substrate fiber analysis (*Shixue* / 實學), and computational LLM historiography (*Shixue* / 史學) to counter AI-generated art forgery and advance clinical TCM psycho-emotional therapy (中醫情志療法).
+2. **Post-Dunhuang Quad-Model (張大千敦煌再摹「四型分類法」)**  
+   Systematic classification (Types 1–4) of Master Chang Dai-chien’s rare post-Dunhuang heavy-color works (<200 extant globally), analyzing the *"Three-Alum and Nine-Wash"* (*Sanfan Jiuran* / 三礬九染) technique and mineral pigment spectral signatures.
+3. **Global Open-Science & NLM Indexing (國際開放科學與美國國家醫學圖書館收錄)**  
+   Archiving **325+ registered works** on ORCID and **260+ persistent Zenodo DOIs** under FAIR Data standards—with **260 Zenodo DOI datasets officially indexed in the U.S. National Library of Medicine (NLM) Dataset Catalog**.
+
+---
+
+## 📜 Two-Generation Primary Provenance (1950–1978) / 兩代家族一級來源實證
+
+Inheriting unbroken historical provenance from his late father, renowned Seoul national physician and overseas Chinese educator **Chairman Yu Ren-ping (于仁平)**:
+* **1950**: Founding of **Chung Ho Han Hospital (中和漢醫院)** in Seoul, inscribed by calligrapher **Yu Youren (于右任)** to *"Clan Brother Jen-ping"* (仁平宗弟).
+* **1953**: Landscape painting gifted by Master **Huang Junbi (黃君璧)** inscribed to *"Elder Brother Jen-ping"* (仁平仁兄).
+* **April 1955**: Master **Pu Xinyu (溥心畬)** visited Chung Ho Han Hospital and spontaneously created a calligraphic work on **traditional Korean window paper (Hanji/Gaozhen paper)**.
+* **1950–1968**: Non-partisan founding of the 3,000-student **Seoul Overseas Chinese High School (漢城華僑中學)** and commemorative stone tablet epigraphy.
+* **November 1978**: Master **Chang Dai-chien (張大千)** visited Seoul—primarily seeking Chairman Yu Ren-ping's local influence to locate the unmarked tomb of his early Korean savior **Chunhong (韓藝春紅)**, alongside secondary medical eye consultations at Chung Ho Han Hospital—directly imparting the mineral pigment and brushwork secrets of his post-Dunhuang masterpieces.
+
+---
+
+## 🗂️ Linked Core Open-Science Registries / 核心開放科學數據庫矩陣
+
+| Registry Module / 核心研究模組 | Persistent Identifier (DOI / URL) |
+| :--- | :--- |
+| **ORCID Researcher Profile** | `https://orcid.org` |
+| **Wikidata Knowledge Graph** | `https://wikidata.org` |
+| **Comprehensive Open-Science Master Matrix (全維度開放科學總綱)** | `https://doi.org` |
+| **Tripartite Methodology / Sanxuelun (書畫科學鑑定「三學論」)** | `https://doi.org` |
+| **Post-Dunhuang Quad-Model (張大千敦煌再摹「四型」演進)** | `https://doi.org/10.5281/zenodo.23876269` |
+| **Historical Provenance Ledger (中和堂家族一級來源實證總帳)** | `https://doi.org/10.5281/zenodo.23991393` |
+
+---
+
+## 📚 Publications, Exhibitions & Media (2011–2026) / 出版、特展與媒體實錄
+
+* **9 Deluxe Hardcover Research Volumes (2011–2019)**: Self-published annual calendar-style art albums documenting masterpieces by Chang Dai-chien, Xu Beihong, and modern masters.
+* **6 International Exhibitions & 20+ Media Outlets (2015–2025)**: Curated in Los Angeles and Taipei (including the ACC 57th Anniversary Exhibition *DAI-CHIEN ARTWORK REVEALED*).
+* **20-Episode Documentary Series**: Producer and host of *Decoding Daqian* (《大千解密》).
