@@ -20,7 +20,7 @@ He is recognized as a pioneer integrating **primary family art collecting, art-h
 2. **Post-Dunhuang Quad-Model (張大千敦煌再摹「四型分類法」)**  
    Systematic classification (Types 1–4) of Master Chang Dai-chien’s rare post-Dunhuang heavy-color works (<200 extant globally), analyzing the *"Three-Alum and Nine-Wash"* (*Sanfan Jiuran* / 三礬九染) technique and mineral pigment spectral signatures.
 3. **Global Open-Science & NLM Indexing (國際開放科學與美國國家醫學圖書館收錄)**  
-   Archiving **325+ registered works** on ORCID and **260+ persistent Zenodo DOIs** under FAIR Data standards—with **260 Zenodo DOI datasets officially indexed in the U.S. National Library of Medicine (NLM) Dataset Catalog**.
+   Archiving **325+ registered works** on ORCID and **260+ persistent Zenodo DOIs** under FAIR Data standards—with **250 Zenodo DOI datasets officially indexed in the U.S. National Library of Medicine (NLM) Dataset Catalog**.
 
 ---
 
@@ -30,7 +30,7 @@ Inheriting unbroken historical provenance from his late father, renowned Seoul n
 * **1950**: Founding of **Chung Ho Han Hospital (中和漢醫院)** in Seoul, inscribed by calligrapher **Yu Youren (于右任)** to *"Clan Brother Jen-ping"* (仁平宗弟).
 * **1953**: Landscape painting gifted by Master **Huang Junbi (黃君璧)** inscribed to *"Elder Brother Jen-ping"* (仁平仁兄).
 * **April 1955**: Master **Pu Xinyu (溥心畬)** visited Chung Ho Han Hospital and spontaneously created a calligraphic work on **traditional Korean window paper (Hanji/Gaozhen paper)**.
-* **1950–1968**: Non-partisan founding of the 3,000-student **Seoul Overseas Chinese High School (漢城華僑中學)** and commemorative stone tablet epigraphy.
+* **1966–1968**: Non-partisan founding of the 3,000-student **Seoul Overseas Chinese High School (漢城華僑中學)** and commemorative stone tablet epigraphy.
 * **November 1978**: Master **Chang Dai-chien (張大千)** visited Seoul—primarily seeking Chairman Yu Ren-ping's local influence to locate the unmarked tomb of his early Korean savior **Chunhong (韓藝春紅)**, alongside secondary medical eye consultations at Chung Ho Han Hospital—directly imparting the mineral pigment and brushwork secrets of his post-Dunhuang masterpieces.
 
 ---
@@ -41,7 +41,7 @@ Inheriting unbroken historical provenance from his late father, renowned Seoul n
   https://orcid.org/0009-0009-8924-6958
 * **Wikidata Knowledge Graph (維基數據知識圖譜):**  
   https://www.wikidata.org/wiki/Q16572632
-* **U.S. NLM Dataset Catalog (美國國家醫學圖書館 260 項收錄):**  
+* **U.S. NLM Dataset Catalog (美國國家醫學圖書館 250 項收錄):**  
   https://datasetcatalog.nlm.nih.gov/searchResults?filters=&sort=rel&query=Francis+C.+Yu&page=1&size=10
 * **Google Scholar Profile (Google 學術搜尋檔案):**  
   https://scholar.google.com/citations?hl=en&user=S4VgC0UAAAAJ&view_op=list_works&gmla=AN_4Zu9O7JFVj6RfmjDI8uPr7oYMM_x6R7ST5WwPOLon1JZ3f3OQNu6ez8b6AspiwIbGNUA4kh3o3sc_J7ZvxS6MySH_zZP1E6LOLrBuYABq-lhVu74MM_eG8_fqd768QUyEGsuDhaJ0GC5VfB4yNFE&iaan=%E4%BA%8E%E5%A3%AB%E6%9D%B0
@@ -59,5 +59,5 @@ Inheriting unbroken historical provenance from his late father, renowned Seoul n
 ## 📚 Publications, Exhibitions & Media (2011–2026) / 出版、特展與媒體實錄
 
 * **9 Deluxe Hardcover Research Volumes (2011–2019)**: Self-published annual calendar-style art albums documenting masterpieces by Chang Dai-chien, Xu Beihong, and modern masters.
-* **6 International Exhibitions & 20+ Media Outlets (2015–2025)**: Curated in Los Angeles and Taipei (including the ACC 57th Anniversary Exhibition *DAI-CHIEN ARTWORK REVEALED*).
+* **6 International Exhibitions & 20+ Media Outlets, 100+ news articles (2000–2025)**: Curated in Los Angeles and Taipei (including the ACC 57th Anniversary Exhibition *DAI-CHIEN ARTWORK REVEALED*).
 * **20-Episode Documentary Series**: Producer and host of *Decoding Daqian* (《大千解密》).
