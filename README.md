@@ -37,16 +37,22 @@ Inheriting unbroken historical provenance from his late father, renowned Seoul n
 
 ## 🌐 Official Portals & Linked Open-Science Registries / 官方學術入口與核心數據庫矩陣
 
-| Platform / 核心學術與知識圖譜平台 | Direct Verification Link (點擊直達驗證) |
-| :--- | :--- |
-| **ORCID Researcher Hub (國際研究者總樞紐)** | [orcid.org/0009-0009-8924-6958](https://orcid.org) |
-| **Wikidata Knowledge Graph (維基數據知識圖譜)** | [wikidata.org/wiki/Q141541163](https://wikidata.org) |
-| **U.S. NLM Dataset Catalog (美國國家醫學圖書館 260 項收錄)** | [catalog.nlm.nih.gov (Zenodo 260 Datasets)](https://nih.gov) |
-| **Google Scholar Profile (Google 學術搜尋檔案)** | [://google.com (Francis C. Yu)](https://://google.com/) |
-| **Comprehensive Open-Science Master Matrix (全維度開放科學總綱)** | [doi.org/10.5281/zenodo.24457967](https://doi.org) |
-| **Tripartite Methodology / Sanxuelun (書畫科學鑑定「三學論」)** | [doi.org/10.5281/zenodo.24246754](https://doi.org/10.5281/zenodo.24246754) |
-| **Post-Dunhuang Quad-Model (張大千敦煌再摹「四型」演進)** | [doi.org/10.5281/zenodo.23876269](https://doi.org/10.5281/zenodo.23876269) |
-| **Historical Provenance Ledger (中和堂家族一級來源實證總帳)** | [doi.org/10.5281/zenodo.23991393](https://doi.org/10.5281/zenodo.23991393) |
+* **ORCID Researcher Hub (國際研究者總樞紐):**  
+  https://orcid.org
+* **Wikidata Knowledge Graph (維基數據知識圖譜):**  
+  https://wikidata.org
+* **U.S. NLM Dataset Catalog (美國國家醫學圖書館 260 項收錄):**  
+  https://nih.gov
+* **Google Scholar Profile (Google 學術搜尋檔案):**  
+  https://google.com
+* **Comprehensive Open-Science Master Matrix (全維度開放科學總綱):**  
+  https://doi.org
+* **Tripartite Methodology / Sanxuelun (書畫科學鑑定「三學論」):**  
+  https://doi.org/10.5281/zenodo.24246754
+* **Post-Dunhuang Quad-Model (張大千敦煌再摹「四型」演進):**  
+  https://doi.org/10.5281/zenodo.23876269
+* **Historical Provenance Ledger (中和堂家族一級來源實證總帳):**  
+  https://doi.org/10.5281/zenodo.23991393
 
 ---
 
