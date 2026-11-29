@@ -1,10 +1,10 @@
 # Dr. Francis C. Yu (于士傑 / 于士杰) — Zhonghe Tang Open-Science & Cultural Heritage Hub
 ### 美籍華裔中醫師暨書畫收藏研究家｜「收藏・研究・發表・開放科學」四位一體跨界先驅
 
-[![ORCID](https://shields.io)](https://orcid.org)
-[![Wikidata](https://shields.io)](https://wikidata.org)
-[![NLM Dataset Catalog](https://shields.io)](https://nih.gov)
-[![Google Scholar](https://shields.io)](https://google.com)
+[![ORCID](https://shields.io)](https://orcid.org/0009-0009-8924-6958)
+[![Wikidata](https://shields.io)](https://www.wikidata.org/wiki/Q16572632)
+[![NLM Dataset Catalog](https://shields.io)](https://datasetcatalog.nlm.nih.gov/searchResults?filters=&sort=rel&query=Francis+C.+Yu&page=1&size=10)
+[![Google Scholar](https://shields.io)](https://scholar.google.com/citations?hl=en&user=S4VgC0UAAAAJ&view_op=list_works&gmla=AN_4Zu9O7JFVj6RfmjDI8uPr7oYMM_x6R7ST5WwPOLon1JZ3f3OQNu6ez8b6AspiwIbGNUA4kh3o3sc_J7ZvxS6MySH_zZP1E6LOLrBuYABq-lhVu74MM_eG8_fqd768QUyEGsuDhaJ0GC5VfB4yNFE&iaan=%E4%BA%8E%E5%A3%AB%E6%9D%B0)
 [![License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
 
 ---
@@ -38,15 +38,15 @@ Inheriting unbroken historical provenance from his late father, renowned Seoul n
 ## 🌐 Official Portals & Linked Open-Science Registries / 官方學術入口與核心數據庫矩陣
 
 * **ORCID Researcher Hub (國際研究者總樞紐):**  
-  https://orcid.org
+  https://orcid.org/0009-0009-8924-6958
 * **Wikidata Knowledge Graph (維基數據知識圖譜):**  
-  https://wikidata.org
+  https://www.wikidata.org/wiki/Q16572632
 * **U.S. NLM Dataset Catalog (美國國家醫學圖書館 260 項收錄):**  
-  https://nih.gov
+  https://datasetcatalog.nlm.nih.gov/searchResults?filters=&sort=rel&query=Francis+C.+Yu&page=1&size=10
 * **Google Scholar Profile (Google 學術搜尋檔案):**  
-  https://google.com
+  https://scholar.google.com/citations?hl=en&user=S4VgC0UAAAAJ&view_op=list_works&gmla=AN_4Zu9O7JFVj6RfmjDI8uPr7oYMM_x6R7ST5WwPOLon1JZ3f3OQNu6ez8b6AspiwIbGNUA4kh3o3sc_J7ZvxS6MySH_zZP1E6LOLrBuYABq-lhVu74MM_eG8_fqd768QUyEGsuDhaJ0GC5VfB4yNFE&iaan=%E4%BA%8E%E5%A3%AB%E6%9D%B0
 * **Comprehensive Open-Science Master Matrix (全維度開放科學總綱):**  
-  https://doi.org
+  https://doi.org/10.5281/zenodo.24457966
 * **Tripartite Methodology / Sanxuelun (書畫科學鑑定「三學論」):**  
   https://doi.org/10.5281/zenodo.24246754
 * **Post-Dunhuang Quad-Model (張大千敦煌再摹「四型」演進):**  
