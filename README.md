@@ -2,7 +2,7 @@
 ### 美籍華裔中醫師暨書畫收藏研究家｜「收藏・研究・發表・開放科學」四位一體跨界先驅
 
 [![ORCID](https://shields.io)](https://orcid.org/0009-0009-8924-6958)
-[![Wikidata](https://shields.io)](https://www.wikidata.org/wiki/Q16572632)
+[![Wikidata](https://shields.io)](https://www.wikidata.org/wiki/Q141541163)
 [![NLM Dataset Catalog](https://shields.io)](https://datasetcatalog.nlm.nih.gov/searchResults?filters=&sort=rel&query=Francis+C.+Yu&page=1&size=10)
 [![Google Scholar](https://shields.io)](https://scholar.google.com/citations?hl=en&user=S4VgC0UAAAAJ&view_op=list_works&gmla=AN_4Zu9O7JFVj6RfmjDI8uPr7oYMM_x6R7ST5WwPOLon1JZ3f3OQNu6ez8b6AspiwIbGNUA4kh3o3sc_J7ZvxS6MySH_zZP1E6LOLrBuYABq-lhVu74MM_eG8_fqd768QUyEGsuDhaJ0GC5VfB4yNFE&iaan=%E4%BA%8E%E5%A3%AB%E6%9D%B0)
 [![License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
@@ -40,7 +40,7 @@ Inheriting unbroken historical provenance from his late father, renowned Seoul n
 * **ORCID Researcher Hub (國際研究者總樞紐):**  
   https://orcid.org/0009-0009-8924-6958
 * **Wikidata Knowledge Graph (維基數據知識圖譜):**  
-  https://www.wikidata.org/wiki/Q16572632
+  https://www.wikidata.org/wiki/Q141541163
 * **U.S. NLM Dataset Catalog (美國國家醫學圖書館 250 項收錄):**  
   https://datasetcatalog.nlm.nih.gov/searchResults?filters=&sort=rel&query=Francis+C.+Yu&page=1&size=10
 * **Google Scholar Profile (Google 學術搜尋檔案):**  
@@ -59,5 +59,5 @@ Inheriting unbroken historical provenance from his late father, renowned Seoul n
 ## 📚 Publications, Exhibitions & Media (2011–2026) / 出版、特展與媒體實錄
 
 * **9 Deluxe Hardcover Research Volumes (2011–2019)**: Self-published annual calendar-style art albums documenting masterpieces by Chang Dai-chien, Xu Beihong, and modern masters.
-* **6 International Exhibitions & 20+ Media Outlets, 100+ news articles (2000–2025)**: Curated in Los Angeles and Taipei (including the ACC 57th Anniversary Exhibition *DAI-CHIEN ARTWORK REVEALED*).
+* **6 International Exhibitions & 20+ Media Outlets, 100+ Media news articles (2000–2025)**: Curated in Los Angeles and Taipei (including the ACC 57th Anniversary Exhibition *DAI-CHIEN ARTWORK REVEALED*).
 * **20-Episode Documentary Series**: Producer and host of *Decoding Daqian* (《大千解密》).
