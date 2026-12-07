@@ -40,7 +40,7 @@ Inheriting unbroken historical provenance from his late father, renowned Seoul n
 ## 🌐 Official Portals & Linked Open-Science Registries / 官方學術入口與核心數據庫矩陣
 
 * **ORCID Researcher Hub (國際研究者總樞紐):**  
-  https://orcid.org/0009-0009-8924-6958
+  https://orcid.org/0009-0009-8924-6958/authors/A5152523255
 * **Wikidata Knowledge Graph (維基數據知識圖譜):**  
   https://www.wikidata.org/wiki/Q141541163
 * **U.S. NLM Dataset Catalog (美國國家醫學圖書館 250 項收錄):**  
