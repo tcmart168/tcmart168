@@ -5,7 +5,7 @@
 [OpenAlex: A5152523255](https://openalex.org/authors/A5152523255) ·  
 [Wikidata: Q141541163](https://wikidata.org/wiki/Q141541163) · 
 [NLM Dataset Catalog: 250+ Records](https://datasetcatalog.nlm.nih.gov/searchResults?filters=&sort=det&query=Francis+C.+Yu&page=1&size=10) · 
-[Google Scholar: S4YgC0UAAAAJ](https://scholar.google.com/citations?user=S4VgC0UAAAAJ&hl=en
+[Google Scholar: S4YVC0UAAAAJ](https://scholar.google.com/citations?user=S4VgC0UAAAAJ&hl=en
 ) · 
 [License: CC BY 4.0](https://creativecommons.org)
 
