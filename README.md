@@ -2,7 +2,7 @@
 ### 美籍華裔中醫師暨書畫收藏研究家｜「收藏・研究・發表・開放科學」四位一體跨界先驅
 
 [![ORCID](https://shields.io)](https://orcid.org/0009-0009-8924-6958)
-[![OpenAlex](https://shields.io)](https://openalex.org)
+[![OpenAlex](https://shields.io)](https://openalex.org/authors/A5152523255)
 
 [![Wikidata](https://shields.io)](https://www.wikidata.org/wiki/Q141541163)
 [![NLM Dataset Catalog](https://shields.io)](https://datasetcatalog.nlm.nih.gov/searchResults?filters=&sort=rel&query=Francis+C.+Yu&page=1&size=10)
