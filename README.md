@@ -23,14 +23,15 @@ He is recognized as a pioneer integrating **primary family art collecting, art-h
 2. **Post-Dunhuang Quad-Model (張大千敦煌再摹「四型分類法」)**  
    Systematic classification (Types 1–4) of Master Chang Dai-chien’s rare post-Dunhuang heavy-color works (<200 extant globally), analyzing the *"Three-Alum and Nine-Wash"* (*Sanfan Jiuran* / 三礬九染) technique and mineral pigment spectral signatures.
 3. **Global Open-Science & NLM Indexing (國際開放科學與美國國家醫學圖書館收錄)**  
-   Archiving **325+ registered works** on ORCID and **260+ persistent Zenodo DOIs** under FAIR Data standards—with **250 Zenodo DOI datasets officially indexed in the U.S. National Library of Medicine (NLM) Dataset Catalog**.
+   Archiving **325+ registered works** on ORCID and **250+ persistent Zenodo DOIs** under FAIR Data standards—with **250 Zenodo DOI datasets officially indexed in the U.S. National Library of Medicine (NLM) Dataset Catalog**.
 
 ---
 
 ## 📜 Two-Generation Primary Provenance (1950–1978) / 兩代家族一級來源實證
 
 Inheriting unbroken historical provenance from his late father, renowned Seoul national physician and overseas Chinese educator **Chairman Yu Ren-ping (于仁平)**:
-* **1950**: Founding of **Chung Ho Han Hospital (中和漢醫院)** in Seoul, inscribed by calligrapher **Yu Youren (于右任)** to *"Clan Brother Jen-ping"* (仁平宗弟).
+* **1950:** Formed close cross-generational friendships (忘年之交) with Korean founding statesman **"Haegong" Shin Ik-hee (申翼熙)** and calligraphy grandmaster **Yu Youren (于右任)**, alongside founding Chung Ho Han Hospital (中和漢醫院) in Seoul with calligraphy inscribed to *"Clansman Younger Brother Renping"* (仁平宗弟).
+
 * **1953**: Landscape painting gifted by Master **Huang Junbi (黃君璧)** inscribed to *"Elder Brother Jen-ping"* (仁平仁兄).
 * **April 1955**: Master **Pu Xinyu (溥心畬)** visited Chung Ho Han Hospital and spontaneously created a calligraphic work on **traditional Korean window paper (Hanji/Gaozhen paper)**.
 * **1966–1968**: Non-partisan founding of the 3,000-student **Seoul Overseas Chinese High School (漢城華僑中學)** and commemorative stone tablet epigraphy.
@@ -53,6 +54,9 @@ https://openalex.org/authors/A5152523255
   https://scholar.google.com/citations?hl=en&user=S4VgC0UAAAAJ&view_op=list_works&gmla=AN_4Zu9O7JFVj6RfmjDI8uPr7oYMM_x6R7ST5WwPOLon1JZ3f3OQNu6ez8b6AspiwIbGNUA4kh3o3sc_J7ZvxS6MySH_zZP1E6LOLrBuYABq-lhVu74MM_eG8_fqd768QUyEGsuDhaJ0GC5VfB4yNFE&iaan=%E4%BA%8E%E5%A3%AB%E6%9D%B0
 * **Comprehensive Open-Science Master Matrix (全維度開放科學總綱):**  
   https://doi.org/10.5281/zenodo.24457966
+* **Double-Lock Forensic Standard Position Paper & Dataset (雙鎖法醫基準白皮書與數據集):**  
+  https://doi.org/10.5281/zenodo.25078952
+
 * **Tripartite Methodology / Sanxuelun (書畫科學鑑定「三學論」):**  
   https://doi.org/10.5281/zenodo.24246754
 * **Post-Dunhuang Quad-Model (張大千敦煌再摹「四型」演進):**  
@@ -67,3 +71,8 @@ https://openalex.org/authors/A5152523255
 * **9 Deluxe Hardcover Research Volumes (2011–2019)**: Self-published annual calendar-style art albums documenting masterpieces by Chang Dai-chien, Xu Beihong, and modern masters.
 * **6 International Exhibitions & 20+ Media Outlets, 100+ Media news articles (2000–2025)**: Curated in Los Angeles and Taipei (including the ACC 57th Anniversary Exhibition *DAI-CHIEN ARTWORK REVEALED*).
 * **20-Episode Documentary Series**: Producer and host of *Decoding Daqian* (《大千解密》).
+---
+
+## 🤝 Open Scientific Collaboration / 國際學術開放合作
+
+Zhonghe Tang welcomes university conservation laboratories, materials scientists, and museum curators worldwide to utilize these **CC BY 4.0** open datasets (2,000+ interconnected nodes across ORCID, Zenodo, DataCite, OpenAIRE, NIH/NLM MeSH, and OpenAlex) for multi-band UV optical verification, microscopic comparison, and joint publications.
