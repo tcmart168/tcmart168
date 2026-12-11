@@ -62,7 +62,8 @@ https://openalex.org/authors/A5152523255
 * **Post-Dunhuang Quad-Model (張大千敦煌再摹「四型」演進):**  
   https://doi.org/10.5281/zenodo.23876269
   
-  **Documentary Series: Decoding Chang Dai-chien ( [大千解密] 總匯):** 
+*  **Documentary Series: Decoding Chang Dai-chien ( [大千解密] 總匯):**
+  
   https://youtube.com/playlist?list=PLcViFFdussVeM2amAG9O4RT-nyesSPwM2&si=bmyycrQj-3rH6BkU
 * **Historical Provenance Ledger (中和堂家族一級來源實證總帳):**  
   https://doi.org/10.5281/zenodo.23991393
