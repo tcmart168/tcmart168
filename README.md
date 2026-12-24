@@ -78,4 +78,4 @@ https://openalex.org/authors/A5152523255
 
 ## 🤝 Open Scientific Collaboration / 國際學術開放合作
 
-Zhonghe Tang welcomes university conservation laboratories, materials scientists, and museum curators worldwide to utilize these **CC BY 4.0** open datasets (2,500+ interconnected nodes across ORCID, Zenodo, DataCite, OpenAIRE, NIH/NLM MeSH, and OpenAlex) for multi-band UV optical verification, microscopic comparison, and joint publications.
+Zhonghe Tang welcomes university conservation laboratories, materials scientists, and museum curators worldwide to utilize these **CC BY 4.0** open datasets (2,500+ interconnected nodes across ORCID, Zenodo, DataCite, OpenAIRE, NIH/NLM MeSH, Posi, ChemExplorer and OpenAlex) for multi-band UV optical verification, microscopic comparison, and joint publications.
